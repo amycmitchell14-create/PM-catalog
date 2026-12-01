@@ -205,3 +205,16 @@ items:
     access: "free"
     link: ""
     tags: ["quick-start", "feature walk-through", "PM skills"]
+  
+  - id: value-commitment-matrix
+    title: "Value Commitment Matrix"
+    filename: "Value Commitment Matrix.pdf"
+    file: "content/Value Commitment Matrix.pdf"
+    path: "content/Value Commitment Matrix.pdf"
+    description: "A companion guide to walk through the value and commitment matrix and examples  ."
+    type: quick-start
+    version: "1.0"
+    status: "current"
+    access: "free"
+    link: ""
+    tags: ["value", "commitment", "matrix"]

@@ -183,6 +183,18 @@ Newsletter content catalog for PM resources. 📰 [Subscribe on Substack](https:
 
 ---
 
+#### 📄 [Value Commitment Matrix](https://amycmitchell14-create.github.io/PM-catalog/content/Value%20Commitment%20Matrix.pdf)
+*A companion guide to walk through the value and commitment matrix and examples  .*
+
+- **Type:** quick-start
+- **Version:** 1.0
+- **Status:** current
+- **Access:** free
+- **Tags:** value, commitment, matrix
+- **File:** [Value Commitment Matrix.pdf](https://raw.githubusercontent.com/amycmitchell14-create/PM-catalog/main/content/Value%20Commitment%20Matrix.pdf)
+
+---
+
 
 ## 🔒 Paid Content
 
